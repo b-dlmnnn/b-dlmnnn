@@ -1,33 +1,20 @@
-# Hi there, I'm bedriye-dlmnnn 🚀
+### Hi there, I'm Bedriye Dilmen 👋
 
-An aspiring AI Engineer mastering core computer science and machine learning principles through Harvard's CS50x course.
+Data Analyst & Machine Learning Developer specializing in Python, SQL, Time-Series Sensor Analytics, and Computer Vision. Harvard CS50x & Google Data Analytics Certified.
 
----
+#### 🔬 About Me
+- 🎓 **Background:** Self-directed researcher focusing on Artificial Intelligence, Machine Learning, and Industrial/Environmental Sensor Data Modeling.
+- ⚡ **Current Focus:** Time-series anomaly detection, statistical process control (SPC), and automated visual inspection pipelines.
+- 📜 **Certifications:** Harvard CS50x Certificate & Google Data Analytics Professional Certificate.
 
-### 🤖 About Me
+#### 🛠️ Tech Stack & Tools
+- **Languages:** Python, SQL, R, C
+- **ML & Data Science:** scikit-learn, OpenCV, Pandas, NumPy, Statistical Process Control (SPC)
+- **Tools & Deployment:** Git, GitHub, Streamlit, SQLite/Relational Databases
 
-- 🎓 **Education:** Self-Driven Software Developer focusing on Artificial Intelligence & Data Science
-- ⚡ **Current Focus:** Algorithms, Data Structures, and Python for AI
-- 💡 **Philosophy:** "First, understand the data. Then, build the intelligence."
-
----
-
-### 🛠️ Tech Stack & Tools
-
-- 🧠 **AI & Data Interest:** Machine Learning Foundations, Data Analysis
-- 💻 **Languages:** Python, C, SQL
-- 🔧 **Version Control:** Git, GitHub
-- 📝 **IDE:** Visual Studio Code
-
----
-
-### 📂 Featured Projects
-
-- 📈 **CS50 Finance Platform** - A full-stack web application for stock portfolio management. *(In Progress)*
-- 🤖 **Predictive Automation Script** - Custom Python scripts designed to automate system workflows using smart logic. *(In Progress)*
-
----
-
-### 🤝 Connect with Me
-
-- 📧 **Email:** x4736305@gmail.com
+#### 🚀 Featured Live Prototypes
+- **[SiliconGuard AI](https://streamlit.app)** – High-dimensional time-series sensor screening prototype (590 sensor variables) with chronological splits and risk-based threshold optimization.
+- **[Vision Inspector](https://streamlit.app)** – Automated visual & sensor pattern classification pipeline built with OpenCV and Random Forest.
+- **[Fab Yield SQL Analytics](https://streamlit.app)** – Relational data warehouse utilizing CTEs, window functions, and SPC monitoring for automated yield & anomaly tracking.
+#### 📫 Connect with Me
+- **Email:** bedriyedlmn@gmail.com 
