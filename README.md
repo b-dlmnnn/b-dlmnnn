@@ -24,4 +24,4 @@ C++17 Systems & Low-Latency Concurrency Developer | Data Analyst specializing in
 
 📫 Connect with Me
 
-• LinkedIn: linkedin.com/in/bedriye-dilmen (Buraya kendi LinkedIn profil linkinizi yapıştırabilirsiniz)
+• LinkedIn: https://www.linkedin.com/in/bedriye-dilmen-6a791a453/
